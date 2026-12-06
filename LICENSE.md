@@ -6,7 +6,7 @@ FSL-1.1-ALv2
 
 ## Notice
 
-Copyright 2026 Uphasia
+Copyright 2026 Uphasia Artificial Intelligence Co., Ltd.
 
 ## Terms and Conditions
 
